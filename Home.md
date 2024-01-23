@@ -7,3 +7,5 @@
 ***
 
 # Topics
+
+* [[OSI model it has seven layers]]
