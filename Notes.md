@@ -1,0 +1,30 @@
+# 2/06/2024 - Routing and Routing Protocols
+
+Routers 
+- Computers that transfer packets between different networks (IP)
+- Post office analogy - zip codes
+- Routers are part of layer 3 of the OSI model, makes decisions using info from IP address in packet
+- Builds a table of Network IDs and IP of the next router in that direction
+- Inspects packets for NetID of Ip address and sends the packet to the next router
+- Doesn't need to know a whole path, just where the next router in the path is
+
+![netijkaloi](https://github.com/rtji0/Arthur-Tech-Journal/assets/157542404/10861149-1005-4b22-985a-4dc89c4f6a66)
+
+Switches
+- Layer 2 of OSI model
+- Monitor MAC addresses in a LAN and the port they use
+- Forwards packets to the right port using MAC address
+
+Routing Table necessities:
+- Network Address
+- Subnet Mask - Subnet mask for that network, so it knows how many bits are in a NetID
+- Next Hop - Next router in the path neighboring current router
+- Interface - Which of the routers own physical interfaces which it can send the packet out of to reach the Next hop
+- Other data includes distance (how many hops to the network) and preference if there are more than one entries for the same route
+
+
+![switchingandroutingtabbles](https://github.com/rtji0/Arthur-Tech-Journal/assets/157542404/8e35370e-ea81-44d1-bbe4-06ea55ed023c)
+
+
+
+
