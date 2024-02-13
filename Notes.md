@@ -1,4 +1,4 @@
-# 2/06/2024 - Routing and Routing Protocols
+# 2/6/2024 - Routing and Routing Protocols
 
 Routers 
 - Computers that transfer packets between different networks (IP)
@@ -25,6 +25,13 @@ Routing Table necessities:
 
 ![switchingandroutingtabbles](https://github.com/rtji0/Arthur-Tech-Journal/assets/157542404/8e35370e-ea81-44d1-bbe4-06ea55ed023c)
 
+## 2/13/2024 - ~~all the quiz answers~~
 
+- 48 bits in a MAC address (12 hex characters)
+- MAC address is built into the NIC (network interface controller)
+- Hubs go to museum, switch with a switch
+- ARP begins by checking ARP cache, determine is local or distant, send to router etc
+- tracert used for tracing the route to a destination using ICMP
+- OSI layer 3 - physical address, routers, IP address
 
 
