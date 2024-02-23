@@ -34,4 +34,15 @@ Routing Table necessities:
 - tracert used for tracing the route to a destination using ICMP
 - OSI layer 3 - physical address, routers, IP address
 
+## 2/20/2024
 
+- Subnet Masks indicate how many bits are used for a Network, and how many bits are used for the Host.
+
+![Table1](https://github.com/rtji0/Arthur-Tech-Journal/assets/157542404/094c499e-4dec-493f-80d8-134c8e3feae6)
+
+![subnetmask](https://github.com/rtji0/Arthur-Tech-Journal/assets/157542404/f8985e9c-446a-42ed-a25e-93b9e858925e)
+
+- Network address goes into router, broadcast address is used 
+
+## 2/23/2024
+- IPs are expensive. Be stingy with em
