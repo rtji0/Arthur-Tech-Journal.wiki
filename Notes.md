@@ -46,3 +46,10 @@ Routing Table necessities:
 
 ## 2/23/2024
 - IPs are expensive. Be stingy with em
+- Most routing bone in 255.255.x.x area
+- 32 bit jasndlfknsaea
+Binary
+- 128 64 32 16 8 4 2 1
+-  1  1  1  1  1 1 0 0
+- 242? no 252
+
