@@ -59,5 +59,6 @@ Binary
 - Not routable through internet
 - 172.(16-31).x.x Also Private
 - 192.168.x.x 
-- 
+
+![dsfsdfas](https://github.com/rtji0/Arthur-Tech-Journal/assets/157542404/d1edc267-8195-4483-bacb-1cc45e55eb62)
 
