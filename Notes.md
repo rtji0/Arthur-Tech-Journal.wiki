@@ -53,3 +53,11 @@ Binary
 -  1  1  1  1  1 1 0 0
 - 242? no 252
 
+## 2/27/2024
+- If you need 31 hosts, don't use network with 30 hosts
+- 10.x.x.x Private Address
+- Not routable through internet
+- 172.(16-31).x.x Also Private
+- 192.168.x.x 
+- 
+
