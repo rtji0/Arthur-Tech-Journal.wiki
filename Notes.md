@@ -76,3 +76,12 @@ CIDR  Subnet Addr   1st       Last     Broadcast
 
        7.8.8.128
 
+- Switch goes to cloud
+- Static Routing -it sucks
+- RIP
+
+
+
+
+
+
