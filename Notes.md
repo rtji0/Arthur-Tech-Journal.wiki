@@ -86,4 +86,18 @@ IGP - Interior Gateway Protocol
 EGP - Exterior Gateway Protocol
 
 
+## 4/2/2024
+
+Access vs Trunk Port
+
+- Access is for end devices, can be assigned only one VLAN
+- Trunk is between two switches, allows for VLANs to san across multiple switches
+  - "tag" packets with VLAN ID
+
+CISCO IOS Tips
+- Up arrow for last command
+- ? for help menu
+- TAB for autocomplete command
+
+
 
