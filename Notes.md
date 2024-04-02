@@ -80,8 +80,10 @@ CIDR  Subnet Addr   1st       Last     Broadcast
 - Static Routing -it sucks
 - RIP
 
+## 3/26/2024
 
-
+IGP - Interior Gateway Protocol
+EGP - Exterior Gateway Protocol
 
 
 
