@@ -98,6 +98,8 @@ CISCO IOS Tips
 - Up arrow for last command
 - ? for help menu
 - TAB for autocomplete command
-
+- exit to go "up" a level
+- show run (do show run in config mode) to view config file
+- no (IP address) to delete IP from interface
 
 
