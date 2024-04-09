@@ -105,4 +105,9 @@ CISCO IOS Tips
 ## 4/5/2024
 
 
+## 4/9/2024
+- Wireless VS Wired Connections
+- Wireless has methods for "handing off" connection, easier network expansion, easier setup, and is cheaper
+- ieee802.org
+- 
 
