@@ -2,7 +2,7 @@
 
 ## Course Journal
 * [[NET-150-03]]
-* [[SEC-110-01 - Glossary]]
+* [[SEC‐110‐01 ‐ Glossary]]
 
 
 ***
